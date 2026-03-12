@@ -1,0 +1,332 @@
+[
+  {
+    "name": "acts",
+    "display_name": "Acts",
+    "book_order": 1
+  },
+  {
+    "name": "amos",
+    "display_name": "Amos",
+    "book_order": 2
+  },
+  {
+    "name": "colossians",
+    "display_name": "Colossians",
+    "book_order": 3
+  },
+  {
+    "name": "daniel",
+    "display_name": "Daniel",
+    "book_order": 4
+  },
+  {
+    "name": "deuteronomy",
+    "display_name": "Deuteronomy",
+    "book_order": 5
+  },
+  {
+    "name": "ecclesiastes",
+    "display_name": "Ecclesiastes",
+    "book_order": 6
+  },
+  {
+    "name": "ephesians",
+    "display_name": "Ephesians",
+    "book_order": 7
+  },
+  {
+    "name": "esther",
+    "display_name": "Esther",
+    "book_order": 8
+  },
+  {
+    "name": "exodus",
+    "display_name": "Exodus",
+    "book_order": 9
+  },
+  {
+    "name": "ezekiel",
+    "display_name": "Ezekiel",
+    "book_order": 10
+  },
+  {
+    "name": "ezra",
+    "display_name": "Ezra",
+    "book_order": 11
+  },
+  {
+    "name": "galatians",
+    "display_name": "Galatians",
+    "book_order": 12
+  },
+  {
+    "name": "genesis",
+    "display_name": "Genesis",
+    "book_order": 13
+  },
+  {
+    "name": "habakkuk",
+    "display_name": "Habakkuk",
+    "book_order": 14
+  },
+  {
+    "name": "haggai",
+    "display_name": "Haggai",
+    "book_order": 15
+  },
+  {
+    "name": "hebrews",
+    "display_name": "Hebrews",
+    "book_order": 16
+  },
+  {
+    "name": "hosea",
+    "display_name": "Hosea",
+    "book_order": 17
+  },
+  {
+    "name": "i_chronicles",
+    "display_name": "I Chronicles",
+    "book_order": 18
+  },
+  {
+    "name": "i_corinthians",
+    "display_name": "I Corinthians",
+    "book_order": 19
+  },
+  {
+    "name": "i_john",
+    "display_name": "I John",
+    "book_order": 20
+  },
+  {
+    "name": "i_kings",
+    "display_name": "I Kings",
+    "book_order": 21
+  },
+  {
+    "name": "i_peter",
+    "display_name": "I Peter",
+    "book_order": 22
+  },
+  {
+    "name": "i_samuel",
+    "display_name": "I Samuel",
+    "book_order": 23
+  },
+  {
+    "name": "i_thessalonians",
+    "display_name": "I Thessalonians",
+    "book_order": 24
+  },
+  {
+    "name": "i_timothy",
+    "display_name": "I Timothy",
+    "book_order": 25
+  },
+  {
+    "name": "ii_chronicles",
+    "display_name": "II Chronicles",
+    "book_order": 26
+  },
+  {
+    "name": "ii_corinthians",
+    "display_name": "II Corinthians",
+    "book_order": 27
+  },
+  {
+    "name": "ii_john",
+    "display_name": "II John",
+    "book_order": 28
+  },
+  {
+    "name": "ii_kings",
+    "display_name": "II Kings",
+    "book_order": 29
+  },
+  {
+    "name": "ii_peter",
+    "display_name": "II Peter",
+    "book_order": 30
+  },
+  {
+    "name": "ii_samuel",
+    "display_name": "II Samuel",
+    "book_order": 31
+  },
+  {
+    "name": "ii_thessalonians",
+    "display_name": "II Thessalonians",
+    "book_order": 32
+  },
+  {
+    "name": "ii_timothy",
+    "display_name": "II Timothy",
+    "book_order": 33
+  },
+  {
+    "name": "iii_john",
+    "display_name": "III John",
+    "book_order": 34
+  },
+  {
+    "name": "isaiah",
+    "display_name": "Isaiah",
+    "book_order": 35
+  },
+  {
+    "name": "james",
+    "display_name": "James",
+    "book_order": 36
+  },
+  {
+    "name": "jeremiah",
+    "display_name": "Jeremiah",
+    "book_order": 37
+  },
+  {
+    "name": "job",
+    "display_name": "Job",
+    "book_order": 38
+  },
+  {
+    "name": "joel",
+    "display_name": "Joel",
+    "book_order": 39
+  },
+  {
+    "name": "john",
+    "display_name": "John",
+    "book_order": 40
+  },
+  {
+    "name": "jonah",
+    "display_name": "Jonah",
+    "book_order": 41
+  },
+  {
+    "name": "joshua",
+    "display_name": "Joshua",
+    "book_order": 42
+  },
+  {
+    "name": "jude",
+    "display_name": "Jude",
+    "book_order": 43
+  },
+  {
+    "name": "judges",
+    "display_name": "Judges",
+    "book_order": 44
+  },
+  {
+    "name": "lamentations",
+    "display_name": "Lamentations",
+    "book_order": 45
+  },
+  {
+    "name": "leviticus",
+    "display_name": "Leviticus",
+    "book_order": 46
+  },
+  {
+    "name": "luke",
+    "display_name": "Luke",
+    "book_order": 47
+  },
+  {
+    "name": "malachi",
+    "display_name": "Malachi",
+    "book_order": 48
+  },
+  {
+    "name": "mark",
+    "display_name": "Mark",
+    "book_order": 49
+  },
+  {
+    "name": "matthew",
+    "display_name": "Matthew",
+    "book_order": 50
+  },
+  {
+    "name": "micah",
+    "display_name": "Micah",
+    "book_order": 51
+  },
+  {
+    "name": "nahum",
+    "display_name": "Nahum",
+    "book_order": 52
+  },
+  {
+    "name": "nehemiah",
+    "display_name": "Nehemiah",
+    "book_order": 53
+  },
+  {
+    "name": "numbers",
+    "display_name": "Numbers",
+    "book_order": 54
+  },
+  {
+    "name": "obadiah",
+    "display_name": "Obadiah",
+    "book_order": 55
+  },
+  {
+    "name": "philemon",
+    "display_name": "Philemon",
+    "book_order": 56
+  },
+  {
+    "name": "philippians",
+    "display_name": "Philippians",
+    "book_order": 57
+  },
+  {
+    "name": "proverbs",
+    "display_name": "Proverbs",
+    "book_order": 58
+  },
+  {
+    "name": "psalms",
+    "display_name": "Psalms",
+    "book_order": 59
+  },
+  {
+    "name": "revelation_of_john",
+    "display_name": "Revelation of John",
+    "book_order": 60
+  },
+  {
+    "name": "romans",
+    "display_name": "Romans",
+    "book_order": 61
+  },
+  {
+    "name": "ruth",
+    "display_name": "Ruth",
+    "book_order": 62
+  },
+  {
+    "name": "song_of_solomon",
+    "display_name": "Song of Solomon",
+    "book_order": 63
+  },
+  {
+    "name": "titus",
+    "display_name": "Titus",
+    "book_order": 64
+  },
+  {
+    "name": "zechariah",
+    "display_name": "Zechariah",
+    "book_order": 65
+  },
+  {
+    "name": "zephaniah",
+    "display_name": "Zephaniah",
+    "book_order": 66
+  }
+]
